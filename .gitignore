@@ -1,0 +1,25 @@
+# Private content
+Notes/
+project/
+Meeting transcript*/
+
+# Project images 
+project image*.jpg
+
+# Text files with links (content moved to README)
+*.txt
+
+# OS generated files
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
+desktop.ini
+
+# Temporary files
+*.tmp
+*.temp
+~$*
